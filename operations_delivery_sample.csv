@@ -1,0 +1,51 @@
+order_id,order_date,promised_delivery_date,shipped_date,delivered_date,region,warehouse,carrier,shipping_method,product_type,units,on_time,delay_reason
+O339459,2026-03-01,2026-03-05,2026-03-02,2026-03-04,LATAM,WH-SG,USPS,Ground,Apparel,2,True,
+O052956,2026-03-02,2026-03-06,2026-03-03,2026-03-10,NA-West,WH-SG,UPS,Ground,Books,2,False,Customs hold
+O900602,2026-03-07,2026-03-10,2026-03-10,2026-03-19,LATAM,WH-BR,DHL,International Economy,Books,8,False,Damaged in transit
+O376725,2026-03-08,2026-03-10,2026-03-10,2026-03-12,EMEA,WH-SG,USPS,Ground,Electronics,3,False,Address issue
+O621550,2026-03-08,2026-03-10,2026-03-09,2026-03-14,NA-East,WH-SG,UPS,2-Day,Supplements,4,False,Damaged in transit
+O340814,2026-03-09,2026-03-11,2026-03-11,2026-03-14,LATAM,WH-SG,LocalCourier,2-Day,Supplements,3,False,Weather
+O199928,2026-03-11,2026-03-14,2026-03-12,2026-03-17,NA-East,WH-SG,UPS,2-Day,Apparel,1,False,Inventory split shipment
+O853292,2026-03-12,2026-03-14,2026-03-15,2026-03-20,APAC,WH-CA,USPS,International Express,Books,1,False,Warehouse backlog
+O464022,2026-03-13,2026-03-16,2026-03-14,2026-03-19,APAC,WH-NJ,FedEx,Overnight,Spare Parts,1,False,Weather
+O855124,2026-03-14,2026-03-24,2026-03-17,2026-03-20,LATAM,WH-CA,USPS,International Economy,Supplements,1,True,
+O181375,2026-03-16,2026-03-23,2026-03-17,2026-03-20,NA-East,WH-CA,DHL,Ground,Apparel,1,True,
+O796360,2026-03-17,2026-03-20,2026-03-18,2026-03-25,APAC,WH-SG,USPS,Ground,Supplements,1,False,Weather
+O859208,2026-03-17,2026-03-21,2026-03-18,2026-03-21,EMEA,WH-SG,UPS,2-Day,Electronics,3,True,
+O699740,2026-03-17,2026-03-20,2026-03-18,2026-03-22,NA-East,WH-SG,FedEx,Overnight,Electronics,1,False,Carrier capacity
+O127761,2026-03-17,2026-03-21,2026-03-18,2026-03-21,NA-East,WH-NJ,DHL,International Economy,Electronics,1,True,
+O690397,2026-03-17,2026-03-27,2026-03-18,2026-03-20,NA-West,WH-NJ,LocalCourier,2-Day,Books,2,True,
+O752166,2026-03-18,2026-03-21,2026-03-20,2026-03-24,EMEA,WH-BR,LocalCourier,International Economy,Supplements,2,False,Address issue
+O588274,2026-03-18,2026-03-20,2026-03-19,2026-03-21,LATAM,WH-DE,UPS,Overnight,Spare Parts,1,False,Address issue
+O546078,2026-03-18,2026-03-23,2026-03-19,2026-03-22,LATAM,WH-CA,USPS,International Economy,Apparel,2,True,
+O856844,2026-03-19,2026-03-23,2026-03-20,2026-03-27,EMEA,WH-BR,LocalCourier,International Economy,Supplements,4,False,Customs hold
+O892384,2026-03-20,2026-03-23,2026-03-22,2026-03-25,EMEA,WH-SG,USPS,International Economy,Spare Parts,1,False,Customs hold
+O761919,2026-03-20,2026-03-25,2026-03-21,2026-03-25,EMEA,WH-NJ,USPS,Ground,Books,2,True,
+O673925,2026-03-21,2026-03-25,2026-03-25,2026-03-28,APAC,WH-DE,LocalCourier,International Express,Electronics,2,False,Inventory split shipment
+O024263,2026-03-21,2026-03-23,2026-03-22,2026-03-29,LATAM,WH-BR,DHL,International Economy,Spare Parts,1,False,Inventory split shipment
+O907620,2026-03-22,2026-03-24,2026-03-26,2026-03-29,NA-West,WH-CA,LocalCourier,Ground,Apparel,2,False,Address issue
+O303424,2026-03-22,2026-03-29,2026-03-26,2026-03-30,NA-West,WH-CA,FedEx,Ground,Books,1,False,Weather
+O364526,2026-03-23,2026-03-28,2026-03-25,2026-03-29,APAC,WH-DE,UPS,International Economy,Home Goods,4,False,Inventory split shipment
+O425592,2026-03-23,2026-03-25,2026-03-24,2026-03-26,APAC,WH-DE,UPS,International Express,Spare Parts,1,False,Inventory split shipment
+O601539,2026-03-24,2026-03-27,2026-03-26,2026-03-28,NA-East,WH-BR,USPS,International Express,Books,1,False,Address issue
+O827752,2026-03-24,2026-03-29,2026-03-25,2026-03-30,NA-West,WH-CA,LocalCourier,Overnight,Apparel,3,False,Carrier capacity
+O757475,2026-03-26,2026-03-28,2026-03-27,2026-03-28,NA-East,WH-SG,LocalCourier,2-Day,Books,2,True,
+O479521,2026-03-26,2026-03-29,2026-03-27,2026-03-31,NA-West,WH-DE,FedEx,Overnight,Apparel,5,False,Damaged in transit
+O706492,2026-03-27,2026-03-31,2026-03-28,2026-04-01,NA-West,WH-BR,DHL,2-Day,Spare Parts,1,False,Inventory split shipment
+O888337,2026-03-30,2026-04-03,2026-04-02,2026-04-07,APAC,WH-BR,UPS,International Express,Electronics,2,False,Weather
+O004320,2026-03-30,2026-04-03,2026-03-31,2026-04-02,LATAM,WH-BR,UPS,Overnight,Books,5,True,
+O939602,2026-03-30,2026-04-01,2026-03-31,2026-04-02,NA-East,WH-SG,UPS,2-Day,Spare Parts,4,False,Weather
+O694569,2026-03-30,2026-04-02,2026-03-31,2026-04-03,NA-West,WH-NJ,UPS,2-Day,Home Goods,2,False,Address issue
+O368362,2026-04-02,2026-04-04,2026-04-03,2026-04-08,APAC,WH-BR,UPS,International Economy,Electronics,3,False,Warehouse backlog
+O466589,2026-04-02,2026-04-05,2026-04-03,2026-04-05,NA-East,WH-CA,USPS,Ground,Books,4,True,
+O879983,2026-04-04,2026-04-14,2026-04-05,2026-04-14,APAC,WH-NJ,DHL,International Express,Electronics,1,True,
+O715429,2026-04-08,2026-04-13,2026-04-09,2026-04-16,APAC,WH-SG,UPS,International Economy,Home Goods,2,False,Weather
+O344046,2026-04-08,2026-04-10,2026-04-09,2026-04-11,EMEA,WH-CA,USPS,Ground,Electronics,1,False,Warehouse backlog
+O372211,2026-04-09,2026-04-14,2026-04-10,2026-04-15,NA-East,WH-BR,FedEx,2-Day,Apparel,1,False,Address issue
+O509929,2026-04-10,2026-04-13,2026-04-11,2026-04-15,EMEA,WH-SG,DHL,2-Day,Supplements,4,False,Damaged in transit
+O634343,2026-04-11,2026-04-18,2026-04-12,2026-04-13,EMEA,WH-DE,DHL,International Express,Spare Parts,1,True,
+O686926,2026-04-11,2026-04-15,2026-04-12,2026-04-13,NA-West,WH-SG,USPS,2-Day,Home Goods,1,True,
+O927444,2026-04-12,2026-04-22,2026-04-16,2026-04-18,APAC,WH-BR,FedEx,International Economy,Apparel,1,True,
+O319342,2026-04-12,2026-04-15,2026-04-13,2026-04-18,LATAM,WH-DE,LocalCourier,International Express,Home Goods,1,False,Address issue
+O018907,2026-04-13,2026-04-16,2026-04-17,2026-04-22,EMEA,WH-DE,LocalCourier,International Economy,Spare Parts,1,False,Warehouse backlog
+O243928,2026-04-13,2026-04-23,2026-04-14,2026-04-18,NA-East,WH-NJ,USPS,International Economy,Electronics,1,True,

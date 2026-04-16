@@ -1,0 +1,37 @@
+month,cost_center,category,budget_usd,actual_usd,variance_usd,variance_pct,vendor,invoice_count,notes
+2026-01,G&A,Shipping,20217.47,25656.94,5439.47,0.269,DHL,8,Overspend driver: surge
+2026-01,Marketing,Cloud/IT,38376.13,31384.59,-6991.54,-0.1822,HubSpot,8,Under budget
+2026-01,Operations,Events,6018.36,6599.94,581.58,0.0966,AWS,5,
+2026-01,Operations,Shipping,5667.56,5957.69,290.13,0.0512,Accenture,12,
+2026-01,Operations,Software,38471.57,43064.25,4592.68,0.1194,Salesforce,1,
+2026-02,Customer Success,Contractors,10611.86,11193.1,581.24,0.0548,Google,13,
+2026-02,Engineering,Cloud/IT,47632.97,48159.75,526.78,0.0111,NetSuite,12,
+2026-02,Engineering,Events,8478.44,10406.7,1928.26,0.2274,NetSuite,2,Overspend driver: surge
+2026-02,Marketing,Shipping,20655.26,22277.13,1621.87,0.0785,Okta,16,
+2026-02,Operations,Contractors,76761.92,79009.83,2247.91,0.0293,AWS,8,
+2026-02,Sales,Contractors,18594.56,17821.96,-772.6,-0.0415,FedEx,11,
+2026-02,Sales,Travel,14049.98,15608.14,1558.16,0.1109,HubSpot,14,
+2026-03,G&A,Travel,7542.42,7449.01,-93.41,-0.0124,Okta,5,
+2026-03,G&A,Utilities,4948.79,4507.54,-441.25,-0.0892,FedEx,12,Under budget
+2026-03,Marketing,Contractors,126416.64,143224.26,16807.62,0.133,HubSpot,6,Overspend driver: surge
+2026-03,Sales,Software,8070.31,8826.5,756.19,0.0937,Workday,15,
+2026-03,Sales,Travel,5604.53,5202.27,-402.26,-0.0718,Accenture,7,
+2026-04,Engineering,Cloud/IT,148145.86,147745.14,-400.72,-0.0027,Zoom,3,
+2026-04,Marketing,Software,26714.15,29390.16,2676.01,0.1002,FedEx,8,
+2026-04,Operations,Shipping,21300.51,19525.03,-1775.48,-0.0834,Regus,5,Under budget
+2026-04,Sales,Shipping,7899.31,8235.14,335.83,0.0425,Workday,9,
+2026-05,Customer Success,Shipping,6752.25,5841.21,-911.04,-0.1349,HubSpot,10,Under budget
+2026-05,Customer Success,Utilities,2575.67,3880.02,1304.35,0.5064,FedEx,11,Overspend driver: surge
+2026-05,Operations,Rent,41966.69,47247.43,5280.74,0.1258,DHL,10,Overspend driver: surge
+2026-05,Operations,Travel,29317.17,33795.65,4478.48,0.1528,Accenture,6,Overspend driver: surge
+2026-05,Sales,Software,23163.61,25229.5,2065.89,0.0892,Regus,15,
+2026-06,Customer Success,Rent,29330.18,32632.66,3302.48,0.1126,NetSuite,12,
+2026-06,Customer Success,Software,7959.29,8415.76,456.47,0.0574,DHL,15,
+2026-06,Engineering,Contractors,25952.84,20656.33,-5296.51,-0.2041,Regus,10,Under budget
+2026-06,Marketing,Payroll,132891.84,164177.2,31285.36,0.2354,DHL,2,Overspend driver: surge
+2026-06,Operations,Cloud/IT,88864.93,81646.84,-7218.09,-0.0812,Zoom,8,Under budget
+2026-06,Operations,Payroll,56192.99,50716.89,-5476.1,-0.0975,Regus,4,Under budget
+2026-06,Operations,Rent,15414.77,17591.14,2176.37,0.1412,Deloitte,10,Overspend driver: surge
+2026-06,Operations,Shipping,13167.4,10406.81,-2760.59,-0.2097,Accenture,5,Under budget
+2026-06,Sales,Cloud/IT,34281.58,39293.24,5011.66,0.1462,Google,17,Overspend driver: surge
+2026-06,Sales,Professional Services,23273.62,20783.2,-2490.42,-0.107,Okta,6,Under budget
